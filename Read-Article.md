@@ -1,0 +1,1 @@
+[Medium Article](https://medium.com/@titasmallick/og-or-opengraph-images-are-important-tool-for-improving-website-seo-8e73745702f1)
